@@ -1,0 +1,14 @@
+# To auto-connect to Wi-Fi
+CIRCUITPY_WIFI_SSID=""
+CIRCUITPY_WIFI_PASSWORD=""
+
+# To enable modifying files from the web.
+# Leave the User field blank in the browser.
+CIRCUITPY_WEB_API_PASSWORD=""
+CIRCUITPY_WEB_API_PORT=80
+
+# Adafruit IO
+ADAFRUIT_IO_USERNAME = ""
+ADAFRUIT_IO_KEY = ""
+
+TZ="America/Los_Angeles"
